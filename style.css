@@ -2,3 +2,5 @@
 @media(max-width:900px){section{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(68px,1fr))}.heading{margin:24px 0 18px;gap:5px}.row{min-height:72px}.rank{width:60px;font-size:26px}.lane{padding:8px;gap:7px}.tile{width:52px;height:52px;font-size:31px}.grid .tile{font-size:37px}nav{height:70px;gap:6px}strong{font-size:21px;gap:5px}i{padding:4px}i svg{width:19px;height:19px}nav button{padding:9px;font-size:14px;gap:5px}aside{padding:18px}}@media(max-width:490px){nav button svg{display:none}small{font-size:12px;padding:5px}.reset{font-size:13px;gap:4px}nav button{padding:9px 6px}strong{letter-spacing:-1px}}
 .pasteHint{text-align:center;font-size:14px;color:#605c68;margin-top:16px}
 @media(max-width:410px){strong{font-size:18px;letter-spacing:-.8px}nav{width:96%;gap:4px}nav button{font-size:13px}}@media(max-width:345px){strong i{display:none}}
+
+[hidden],.watching .pasteHint,.watching aside button.yellow:not(.fork){display:none}.watching .tile,.watching .rank{cursor:default;transform:none}.role{width:auto;margin:0}.fork{margin:0 0 16px}.watching small{white-space:nowrap;background:#eee6ff;color:#482995}
