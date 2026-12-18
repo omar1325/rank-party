@@ -1,2 +1,1 @@
-﻿// Supabase dashboard > Connect. Use ONLY a publishable key.
-window.PARTY={url:"",key:""};
+window.PARTY={url:"https://jqoluokjvvpfknmhirss.supabase.co",key:"sb_publishable__K7YIlQTTBtLVOzIVkPGkw_ru9fe1Es"};
