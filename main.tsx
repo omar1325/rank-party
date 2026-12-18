@@ -24,6 +24,8 @@ async function create(value:string,source:string|null=null,demo=false){
  if(rid)location.assign(link);else location.replace(link)
  }catch(e){creating=false;throw e}
 }
+import {useEffect,useState,useRef} from 'react'
+import {Plus,Users,Pencil,RotateCcw,GripVertical,X,Link2,Layers,ImagePlus,Check} from 'lucide-react'
 const colors=['#ff8584','#ffb574','#ffdc68','#9fe1a5','#90caff','#c4abff']
 const foods=Array.from('🍕🍔🍟🌮🍣🍜🌭🥨🍩🍪🍿🧁🍉🍓🥑🍦🍫🥐')
 function initial(demo:boolean){return {title:demo?'Food Fight':'Untitled list',tiers:'SABCDF'.split(''),items:demo?foods.map((value,i)=>({key:String(i),value,row:'0011122334'[i]||'bank'})):[]}}
